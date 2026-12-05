@@ -4,7 +4,7 @@ A fast, modern, **single-file** web app to search, preview and download books fr
 
 The default MediaWiki file search is slow and hard to browse, so this project replaces it with a clean book-library interface. It is **open source** and built for everyone to improve. Pull requests are welcome.
 
-> 🔗 **Live demo:** `https://<your-username>.github.io/<repo-name>/`
+> 🔗 **Live demo:** `https://bdstudymaterial.github.io/theogo-downloader/`
 > 🌐 **More theology articles:** [theogo.miraheze.org](https://theogo.miraheze.org/wiki/Main_Page)
 
 ---
@@ -31,8 +31,8 @@ Open the live demo link above.
 
 ### Run it locally
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/bdstudymaterial/theogo-downloader.git
+cd theogo-downloader
 # just open index.html in your browser, or serve it:
 npx serve .
 ```
@@ -40,7 +40,7 @@ npx serve .
 ### Host your own copy (free)
 1. Fork this repo.
 2. Go to **Settings → Pages → Deploy from branch → `main` / root**.
-3. Your site is live at `https://<you>.github.io/<repo>/`.
+3. Your site is live at `https://bdstudymaterial.github.io/theogo-downloader/`.
 
 ### Install as a desktop app
 Open the hosted page in Chrome or Edge, then choose **Install page as app**. To build a real Windows `.exe`, see [Build a Windows app](#-build-a-windows-app).
@@ -167,7 +167,7 @@ Contributions of every size are welcome, whether it's a bug fix, a design tweak 
 4. Test in Chrome and Firefox, on mobile width too.
 5. Commit with a clear message and open a **Pull Request** describing what changed and why (screenshots help).
 
-Found a bug or have an idea? [Open an issue](../../issues).
+Found a bug or have an idea? [Open an issue](https://github.com/bdstudymaterial/theogo-downloader/issues).
 
 ### Code style
 - Vanilla JS (ES2020), no frameworks
